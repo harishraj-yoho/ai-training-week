@@ -1,1 +1,3 @@
-# ai-training-week
+#ai-training-week
+
+Created by Team B
